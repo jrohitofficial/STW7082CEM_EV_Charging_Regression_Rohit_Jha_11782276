@@ -1,0 +1,30 @@
+# Python / Jupyter virtual environments & caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Raw large datasets (>50 MB Charging_Data.csv & archive.zip; download via Kaggle/Figshare URLs)
+08_Kaggle_Dataset/
+09_Dataset/
+
+# Apache Spark & Tableau Hyper runtime logs / scratch directories
+hyperd.log
+derby.log
+metastore_db/
+spark-warehouse/
+*.tmp
+*.bak
+
+# Office / Tableau temporary lock & recovery files & OS metadata
+~$*.docx
+~$*.xlsx
+~*.twbr
+*.twbr
+.DS_Store
+Thumbs.db
+desktop.ini

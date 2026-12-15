@@ -1,0 +1,5 @@
+frequency_tier,users,total_sessions,avg_kwh_per_session
+2-5 Sessions (Occasional),19837,54131,15.47
+1 Session (One-Time),27452,27452,20.13
+6-20 Sessions (Regular),5069,50964,16.56
+21+ Sessions (High-Frequency),2954,253909,19.01

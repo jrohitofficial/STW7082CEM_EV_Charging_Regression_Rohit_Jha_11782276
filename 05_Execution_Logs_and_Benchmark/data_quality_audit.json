@@ -1,0 +1,156 @@
+{
+  "student": "Rohit Jha",
+  "cuid": "11782276",
+  "spark_version": "3.5.3",
+  "spark_master": "local[*]",
+  "hostname": "J-ROHIT",
+  "username": "jrohitofficial_",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "raw_rows": 441077,
+  "raw_columns": 24,
+  "distinct_dtypes": [
+    "double",
+    "int",
+    "string",
+    "timestamp"
+  ],
+  "clean_rows": 386456,
+  "retention_pct": 87.62,
+  "train_rows": 309436,
+  "test_rows": 77020,
+  "modelling_orig_cols_retained": 20,
+  "modelling_orig_cols_pct": 83.3,
+  "correlations": {
+    "session_duration_min": 0.3997,
+    "queue_wait_min": -0.0663,
+    "Temperature_C": 0.0087,
+    "Relative_Humidity_Pct": 0.0074,
+    "Precipitation_mm": 0.0091,
+    "start_hour": -0.0205,
+    "hour_sin": 0.0496,
+    "hour_cos": 0.0825,
+    "is_weekend": -0.0015,
+    "Is_full_charge": 0.2159,
+    "Is_abnormal": -0.1592
+  },
+  "models": [
+    {
+      "Model": "Random Forest Regressor",
+      "Role": "Comparison 3",
+      "RMSE_kWh": 6.2752,
+      "MAE_kWh": 4.2956,
+      "R2": 0.7491,
+      "Train_Time_Sec": 139.06
+    },
+    {
+      "Model": "Gradient-Boosted Trees (GBT)",
+      "Role": "Comparison 4",
+      "RMSE_kWh": 6.2958,
+      "MAE_kWh": 4.3351,
+      "R2": 0.7474,
+      "Train_Time_Sec": 512.86
+    },
+    {
+      "Model": "Decision Tree Regressor",
+      "Role": "Comparison 2",
+      "RMSE_kWh": 6.3951,
+      "MAE_kWh": 4.375,
+      "R2": 0.7394,
+      "Train_Time_Sec": 82.32
+    },
+    {
+      "Model": "Generalized Linear Regression",
+      "Role": "Comparison 1",
+      "RMSE_kWh": 7.4019,
+      "MAE_kWh": 5.4309,
+      "R2": 0.6509,
+      "Train_Time_Sec": 18.4
+    },
+    {
+      "Model": "Linear Regression",
+      "Role": "Baseline",
+      "RMSE_kWh": 7.402,
+      "MAE_kWh": 5.4306,
+      "R2": 0.6509,
+      "Train_Time_Sec": 37.98
+    }
+  ],
+  "best_model": {
+    "Model": "Random Forest Regressor",
+    "Role": "Comparison 3",
+    "RMSE_kWh": 6.2752,
+    "MAE_kWh": 4.2956,
+    "R2": 0.7491,
+    "Train_Time_Sec": 139.06
+  },
+  "top_features": [
+    {
+      "Feature": "expected_kwh_user",
+      "Importance": 0.401679
+    },
+    {
+      "Feature": "session_duration_min",
+      "Importance": 0.245842
+    },
+    {
+      "Feature": "expected_kwh_post",
+      "Importance": 0.17968
+    },
+    {
+      "Feature": "user_avg_kwh",
+      "Importance": 0.058302
+    },
+    {
+      "Feature": "log_duration",
+      "Importance": 0.049585
+    },
+    {
+      "Feature": "user_avg_rate",
+      "Importance": 0.037135
+    },
+    {
+      "Feature": "post_avg_rate",
+      "Importance": 0.005192
+    },
+    {
+      "Feature": "duration_x_full",
+      "Importance": 0.004795
+    },
+    {
+      "Feature": "Is_abnormal",
+      "Importance": 0.003135
+    },
+    {
+      "Feature": "post_avg_kwh",
+      "Importance": 0.003061
+    },
+    {
+      "Feature": "hour_cos",
+      "Importance": 0.001587
+    },
+    {
+      "Feature": "year",
+      "Importance": 0.001017
+    },
+    {
+      "Feature": "Temperature_C_imp",
+      "Importance": 0.000846
+    },
+    {
+      "Feature": "month",
+      "Importance": 0.000723
+    },
+    {
+      "Feature": "queue_wait_min_imp",
+      "Importance": 0.000678
+    }
+  ],
+  "total_mwh": 7249.79,
+  "mean_kwh": 18.76,
+  "median_kwh": 16.84,
+  "max_kwh": 117.74,
+  "unique_stations": 13,
+  "unique_districts": 3,
+  "unique_posts": 92,
+  "unique_users": 55312
+}

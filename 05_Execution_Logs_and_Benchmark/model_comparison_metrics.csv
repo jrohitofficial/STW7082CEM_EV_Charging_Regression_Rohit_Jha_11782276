@@ -1,0 +1,6 @@
+MAE_kWh,Model,R2,RMSE_kWh,Role,Train_Time_Sec
+4.2956,Random Forest Regressor,0.7491,6.2752,Comparison 3,139.06
+4.3351,Gradient-Boosted Trees (GBT),0.7474,6.2958,Comparison 4,512.86
+4.375,Decision Tree Regressor,0.7394,6.3951,Comparison 2,82.32
+5.4309,Generalized Linear Regression,0.6509,7.4019,Comparison 1,18.4
+5.4306,Linear Regression,0.6509,7.402,Baseline,37.98

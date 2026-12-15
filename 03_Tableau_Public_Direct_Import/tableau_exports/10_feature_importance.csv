@@ -1,0 +1,16 @@
+Feature,Importance
+expected_kwh_user,0.401679
+session_duration_min,0.245842
+expected_kwh_post,0.17968
+user_avg_kwh,0.058302
+log_duration,0.049585
+user_avg_rate,0.037135
+post_avg_rate,0.005192
+duration_x_full,0.004795
+Is_abnormal,0.003135
+post_avg_kwh,0.003061
+hour_cos,0.001587
+year,0.001017
+Temperature_C_imp,0.000846
+month,0.000723
+queue_wait_min_imp,0.000678

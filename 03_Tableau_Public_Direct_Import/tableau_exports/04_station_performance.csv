@@ -1,0 +1,14 @@
+Location_Information,District_Name,sessions,active_posts,unique_users,total_kwh,avg_kwh,avg_duration_min,abnormal_pct
+Park B,Tongxiang,54036,8,5671,1192466.61,22.07,67.71,4.29
+Bus Station,Tongxiang,55131,8,6922,1135981.56,20.61,72.83,2.77
+Shopping Mall,Tongxiang,46913,8,6635,854666.67,18.22,75.25,10.56
+Government Agency,Xiuzhou,33420,8,3973,768331.72,22.99,79.07,5.36
+Expressway Service District C,Xiuzhou,39893,8,21085,605068.35,15.17,31.1,14.13
+Technology Park,Nanhu,27639,4,4164,546156.94,19.76,58.17,7.06
+Wholesale Market,Xiuzhou,27613,8,3756,456838.3,16.54,83.49,23.3
+Tourist Attraction,Nanhu,20263,8,4524,356130.39,17.58,47.05,14.98
+Financial Industrial Park,Nanhu,17197,8,3642,347628.35,20.21,56.23,11.83
+Park A,Tongxiang,26050,8,7417,328759.75,12.62,43.84,15.12
+Industrial Park,Tongxiang,17048,8,3568,308481.47,18.09,72.23,2.7
+Expressway Service District A,Xiuzhou,11229,4,6909,179923.31,16.02,31.66,12.91
+Expressway Service District B,Xiuzhou,10024,4,6454,169361.15,16.9,34.04,8.39

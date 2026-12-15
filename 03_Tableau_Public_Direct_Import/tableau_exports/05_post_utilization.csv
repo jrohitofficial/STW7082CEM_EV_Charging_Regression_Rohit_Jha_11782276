@@ -1,0 +1,93 @@
+Location_Information,Charging_Post_ID,sessions,total_kwh,avg_kwh,abnormal_pct
+Park B,46,7748,173165.59,22.35,2.7
+Park B,52,7551,164958.22,21.85,2.66
+Park B,51,6946,161106.95,23.19,3.17
+Park B,47,6609,156305.94,23.65,5.89
+Bus Station,60,7289,154795.46,21.24,2.03
+Bus Station,55,7159,154174.13,21.54,1.93
+Park B,48,6270,153292.85,24.45,6.43
+Bus Station,57,7116,152498.4,21.43,1.84
+Bus Station,59,7345,151408.51,20.61,3.73
+Bus Station,56,7112,145780.53,20.5,3.66
+Park B,50,6416,142768.08,22.25,6.78
+Park B,49,6453,141875.09,21.99,3.07
+Shopping Mall,23,7295,141018.14,19.33,6.91
+Technology Park,17,7012,140203.8,19.99,6.67
+Bus Station,53,7307,139536.92,19.1,2.44
+Technology Park,20,6849,138312.11,20.19,6.54
+Technology Park,18,7131,137981.27,19.35,7.87
+Shopping Mall,25,6670,131550.57,19.72,7.93
+Technology Park,19,6647,129659.76,19.51,7.15
+Shopping Mall,22,6677,126984.57,19.02,8.12
+Bus Station,58,6127,125064.5,20.41,3.66
+Government Agency,63,5305,119775.09,22.58,2.28
+Expressway Service District C,77,7267,113682.6,15.64,14.13
+Bus Station,54,5676,112723.11,19.86,3.1
+Government Agency,67,4632,106199.03,22.93,3.17
+Shopping Mall,21,5970,105605.73,17.69,12.36
+Government Agency,65,4490,102523.37,22.83,2.52
+Shopping Mall,26,5514,102186.91,18.53,7.83
+Government Agency,66,4413,100381.43,22.75,4.33
+Park B,45,6043,98993.89,16.38,4.32
+Government Agency,68,3903,92326.19,23.66,6.94
+Shopping Mall,28,5578,88470.77,15.86,13.19
+Government Agency,61,3852,87902.51,22.82,8.33
+Shopping Mall,27,4847,86113.17,17.77,17.72
+Expressway Service District C,79,5907,85160.86,14.42,16.03
+Expressway Service District C,81,5740,84597.96,14.74,18.24
+Wholesale Market,87,4387,84464.17,19.25,12.65
+Government Agency,64,3556,83829.36,23.57,6.07
+Expressway Service District C,84,5479,77696.78,14.18,13.65
+Government Agency,62,3269,75394.74,23.06,12.54
+Expressway Service District C,82,5326,73961.2,13.89,14.14
+Expressway Service District C,83,4479,73466.89,16.4,11.99
+Shopping Mall,24,4362,72736.81,16.68,14.03
+Wholesale Market,92,4204,69361.48,16.5,31.4
+Expressway Service District A,74,4028,66124.36,16.42,13.28
+Tourist Attraction,1,3543,62678.18,17.69,12.5
+Industrial Park,40,3634,61782.75,17.0,2.67
+Expressway Service District A,76,3632,59155.86,16.29,12.58
+Financial Industrial Park,10,2952,57911.95,19.62,9.35
+Park A,32,4787,57375.12,11.99,15.96
+Expressway Service District B,70,3425,56965.58,16.63,7.74
+Wholesale Market,89,3791,56906.32,15.01,33.32
+Tourist Attraction,5,3305,56540.21,17.11,11.23
+Wholesale Market,85,3108,55727.39,17.93,12.97
+Tourist Attraction,3,3115,54137.87,17.38,11.27
+Expressway Service District C,78,3205,53241.08,16.61,10.02
+Expressway Service District B,71,3062,52016.98,16.99,11.14
+Financial Industrial Park,13,2522,51927.57,20.59,11.26
+Wholesale Market,88,2911,51574.09,17.72,14.5
+Park A,29,4345,51250.18,11.8,19.63
+Expressway Service District B,69,2861,51231.56,17.91,5.56
+Industrial Park,37,2887,50977.33,17.66,2.53
+Wholesale Market,86,2932,50029.66,17.06,11.39
+Wholesale Market,91,3090,49220.36,15.93,32.72
+Financial Industrial Park,12,2398,48462.86,20.21,9.42
+Tourist Attraction,7,2570,47193.39,18.36,18.99
+Park A,30,4163,46352.15,11.13,23.01
+Park A,35,3424,45573.27,13.31,7.51
+Financial Industrial Park,9,2184,45152.72,20.67,9.07
+Financial Industrial Park,11,2456,44878.26,18.27,9.69
+Industrial Park,38,2490,43362.6,17.41,1.97
+Expressway Service District C,80,2490,43260.98,17.37,10.36
+Tourist Attraction,6,2346,42203.95,17.99,11.59
+Park A,33,2535,40625.32,16.03,12.03
+Financial Industrial Park,14,1884,40102.64,21.29,15.55
+Wholesale Market,90,3190,39554.83,12.4,35.27
+Expressway Service District A,75,2460,39155.77,15.92,12.11
+Financial Industrial Park,15,1803,37234.32,20.65,20.3
+Industrial Park,39,1873,36921.23,19.71,3.2
+Industrial Park,43,1819,35024.06,19.25,3.19
+Industrial Park,41,1852,34307.98,18.52,2.86
+Tourist Attraction,4,1916,33307.58,17.38,21.19
+Park A,34,2465,31207.89,12.66,7.79
+Industrial Park,42,1759,31150.78,17.71,2.39
+Tourist Attraction,2,1778,30981.39,17.42,20.87
+Park A,31,2221,30178.03,13.59,6.17
+Tourist Attraction,8,1690,29087.82,17.21,19.76
+Park A,36,2110,26197.79,12.42,22.42
+Financial Industrial Park,16,998,21958.03,22.0,15.33
+Expressway Service District A,73,1109,15487.32,13.97,14.43
+Industrial Park,44,734,14954.74,20.37,3.95
+Expressway Service District B,72,676,9147.03,13.53,11.24
