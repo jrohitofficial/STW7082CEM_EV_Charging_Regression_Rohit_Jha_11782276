@@ -4,6 +4,9 @@
     <AccessibleZoneTabOrder />
     <AnimationOnByDefault />
     <AutoCreateAndUpdateDSDPhoneLayouts />
+    <BasicButtonObject />
+    <BasicButtonObjectTextSupport />
+    <NavigationAction />
     <IntuitiveSorting />
     <IntuitiveSorting_SP2 />
     <MapboxVectorStylesAndLayers />
@@ -3282,15 +3285,54 @@
       <layout-options>
         <title>
           <formatted-text>
-            <run bold="true" fontalignment="1" fontsize="15">EV Charging Demand Forecasting &amp; Grid Analytics — Executive Overview (Jiaxing 2019–2021)</run>
+            <run bold="true" fontalignment="1" fontsize="14">EV Charging Demand Forecasting &amp; Grid Analytics — Executive Overview (Jiaxing 2019–2021)</run>
           </formatted-text>
         </title>
       </layout-options>
       <style />
       <size maxheight="900" maxwidth="1440" minheight="900" minwidth="1440" sizing-mode="fixed" />
       <zones>
-        <zone h="5800" id="2" type-v2="title" w="99000" x="500" y="800" />
-        <zone h="13200" id="10" name="KPI_Total_Sessions" w="24000" x="500" y="7300">
+        <zone h="4400" id="2" type-v2="title" w="99000" x="500" y="500" />
+        <zone h="3400" id="90" type-v2="dashboard-object" w="32600" x="500" y="5200">
+          <button action="tabdoc:goto-sheet window-id=&quot;{DD0A1A8E-A35B-C6F3-2F85-C52ABF52FCE8}&quot;" button-type="text">
+            <button-visual-state>
+              <caption>1. Executive Overview (V01-V04, V12, V14)</caption>
+              <tooltip-text>Open 1. Executive Overview (V01-V04, V12, V14)</tooltip-text>
+              <button-caption-font-style fontcolor="#ffffff" fontname="Tableau Semibold" fontsize="10" />
+              <format attr="background-color" value="#1e3a8a" />
+              <format attr="border-style" value="solid" />
+              <format attr="border-width" value="1" />
+              <format attr="border-color" value="#1e3a8a" />
+            </button-visual-state>
+          </button>
+        </zone>
+        <zone h="3400" id="91" type-v2="dashboard-object" w="32600" x="33700" y="5200">
+          <button action="tabdoc:goto-sheet window-id=&quot;{B3285B72-42C0-6665-73C4-BD413A8D79DD}&quot;" button-type="text">
+            <button-visual-state>
+              <caption>2. Operations, Weather &amp; Faults (V05-V11)</caption>
+              <tooltip-text>Open 2. Operations, Weather &amp; Faults (V05-V11)</tooltip-text>
+              <button-caption-font-style fontcolor="#0f172a" fontname="Tableau Semibold" fontsize="10" />
+              <format attr="background-color" value="#e2e8f0" />
+              <format attr="border-style" value="solid" />
+              <format attr="border-width" value="1" />
+              <format attr="border-color" value="#cbd5e1" />
+            </button-visual-state>
+          </button>
+        </zone>
+        <zone h="3400" id="92" type-v2="dashboard-object" w="32600" x="66900" y="5200">
+          <button action="tabdoc:goto-sheet window-id=&quot;{9E022456-DF69-9BB1-0292-B8EEC64A97A0}&quot;" button-type="text">
+            <button-visual-state>
+              <caption>3. ML Regression Diagnostics (V08, V12-V15)</caption>
+              <tooltip-text>Open 3. ML Regression Diagnostics (V08, V12-V15)</tooltip-text>
+              <button-caption-font-style fontcolor="#0f172a" fontname="Tableau Semibold" fontsize="10" />
+              <format attr="background-color" value="#e2e8f0" />
+              <format attr="border-style" value="solid" />
+              <format attr="border-width" value="1" />
+              <format attr="border-color" value="#cbd5e1" />
+            </button-visual-state>
+          </button>
+        </zone>
+        <zone h="12600" id="10" name="KPI_Total_Sessions" w="24000" x="500" y="9200">
           <zone-style>
             <format attr="border-color" value="#cbd5e1" />
             <format attr="border-style" value="solid" />
@@ -3299,7 +3341,7 @@
             <format attr="padding" value="4" />
           </zone-style>
         </zone>
-        <zone h="13200" id="11" name="KPI_Total_Energy_MWh" w="24000" x="25500" y="7300">
+        <zone h="12600" id="11" name="KPI_Total_Energy_MWh" w="24000" x="25500" y="9200">
           <zone-style>
             <format attr="border-color" value="#cbd5e1" />
             <format attr="border-style" value="solid" />
@@ -3308,7 +3350,7 @@
             <format attr="padding" value="4" />
           </zone-style>
         </zone>
-        <zone h="13200" id="12" name="KPI_Mean_Session_kWh" w="24000" x="50500" y="7300">
+        <zone h="12600" id="12" name="KPI_Mean_Session_kWh" w="24000" x="50500" y="9200">
           <zone-style>
             <format attr="border-color" value="#cbd5e1" />
             <format attr="border-style" value="solid" />
@@ -3317,7 +3359,7 @@
             <format attr="padding" value="4" />
           </zone-style>
         </zone>
-        <zone h="13200" id="13" name="KPI_Best_RF_RMSE" w="24000" x="75500" y="7300">
+        <zone h="12600" id="13" name="KPI_Best_RF_RMSE" w="24000" x="75500" y="9200">
           <zone-style>
             <format attr="border-color" value="#cbd5e1" />
             <format attr="border-style" value="solid" />
@@ -3326,12 +3368,12 @@
             <format attr="padding" value="4" />
           </zone-style>
         </zone>
-        <zone h="38000" id="3" name="V01_Monthly_Demand_Trend" w="32500" x="500" y="21500" />
-        <zone h="38000" id="4" name="V02_Hourly_Weekday_Heatmap" w="32500" x="33750" y="21500" />
-        <zone h="38000" id="7" name="V03_TOU_Tariff_Summary" w="32500" x="67000" y="21500" />
-        <zone h="39000" id="5" name="V04_Station_Performance" w="41000" x="500" y="60300" />
-        <zone h="39000" id="6" name="V12_Model_Comparison" w="29500" x="42000" y="60300" />
-        <zone h="39000" id="8" name="V14_Actual_vs_Predicted" w="27500" x="72000" y="60300" />
+        <zone h="37200" id="3" name="V01_Monthly_Demand_Trend" w="32500" x="500" y="22500" />
+        <zone h="37200" id="4" name="V02_Hourly_Weekday_Heatmap" w="32500" x="33750" y="22500" />
+        <zone h="37200" id="7" name="V03_TOU_Tariff_Summary" w="32500" x="67000" y="22500" />
+        <zone h="38700" id="5" name="V04_Station_Performance" w="41000" x="500" y="60500" />
+        <zone h="38700" id="6" name="V12_Model_Comparison" w="29500" x="42000" y="60500" />
+        <zone h="38700" id="8" name="V14_Actual_vs_Predicted" w="27500" x="72000" y="60500" />
       </zones>
       <simple-id uuid="{36A2266B-C29F-03C8-4648-8A99F303822E}" />
     </dashboard>
@@ -3339,20 +3381,59 @@
       <layout-options>
         <title>
           <formatted-text>
-            <run bold="true" fontalignment="1" fontsize="15">Operational Infrastructure, Dispersion, Weather &amp; Fault Analytics (V05–V11)</run>
+            <run bold="true" fontalignment="1" fontsize="14">Operational Infrastructure, Dispersion, Weather &amp; Fault Analytics (V05–V11)</run>
           </formatted-text>
         </title>
       </layout-options>
       <style />
       <size maxheight="900" maxwidth="1440" minheight="900" minwidth="1440" sizing-mode="fixed" />
       <zones>
-        <zone h="6000" id="2" type-v2="title" w="99000" x="500" y="800" />
-        <zone h="45500" id="3" name="V05_Post_Utilization" w="32500" x="500" y="7800" />
-        <zone h="45500" id="4" name="V06_Energy_Histogram" w="32500" x="33750" y="7800" />
-        <zone h="45500" id="5" name="V07_Station_BoxPlot" w="32500" x="67000" y="7800" />
-        <zone h="45000" id="6" name="V09_Weather_Demand" w="32500" x="500" y="54200" />
-        <zone h="45000" id="7" name="V10_Termination_Faults" w="32500" x="33750" y="54200" />
-        <zone h="45000" id="8" name="V11_User_Frequency" w="32500" x="67000" y="54200" />
+        <zone h="4400" id="2" type-v2="title" w="99000" x="500" y="500" />
+        <zone h="3400" id="90" type-v2="dashboard-object" w="32600" x="500" y="5200">
+          <button action="tabdoc:goto-sheet window-id=&quot;{DD0A1A8E-A35B-C6F3-2F85-C52ABF52FCE8}&quot;" button-type="text">
+            <button-visual-state>
+              <caption>1. Executive Overview (V01-V04, V12, V14)</caption>
+              <tooltip-text>Open 1. Executive Overview (V01-V04, V12, V14)</tooltip-text>
+              <button-caption-font-style fontcolor="#0f172a" fontname="Tableau Semibold" fontsize="10" />
+              <format attr="background-color" value="#e2e8f0" />
+              <format attr="border-style" value="solid" />
+              <format attr="border-width" value="1" />
+              <format attr="border-color" value="#cbd5e1" />
+            </button-visual-state>
+          </button>
+        </zone>
+        <zone h="3400" id="91" type-v2="dashboard-object" w="32600" x="33700" y="5200">
+          <button action="tabdoc:goto-sheet window-id=&quot;{B3285B72-42C0-6665-73C4-BD413A8D79DD}&quot;" button-type="text">
+            <button-visual-state>
+              <caption>2. Operations, Weather &amp; Faults (V05-V11)</caption>
+              <tooltip-text>Open 2. Operations, Weather &amp; Faults (V05-V11)</tooltip-text>
+              <button-caption-font-style fontcolor="#ffffff" fontname="Tableau Semibold" fontsize="10" />
+              <format attr="background-color" value="#1e3a8a" />
+              <format attr="border-style" value="solid" />
+              <format attr="border-width" value="1" />
+              <format attr="border-color" value="#1e3a8a" />
+            </button-visual-state>
+          </button>
+        </zone>
+        <zone h="3400" id="92" type-v2="dashboard-object" w="32600" x="66900" y="5200">
+          <button action="tabdoc:goto-sheet window-id=&quot;{9E022456-DF69-9BB1-0292-B8EEC64A97A0}&quot;" button-type="text">
+            <button-visual-state>
+              <caption>3. ML Regression Diagnostics (V08, V12-V15)</caption>
+              <tooltip-text>Open 3. ML Regression Diagnostics (V08, V12-V15)</tooltip-text>
+              <button-caption-font-style fontcolor="#0f172a" fontname="Tableau Semibold" fontsize="10" />
+              <format attr="background-color" value="#e2e8f0" />
+              <format attr="border-style" value="solid" />
+              <format attr="border-width" value="1" />
+              <format attr="border-color" value="#cbd5e1" />
+            </button-visual-state>
+          </button>
+        </zone>
+        <zone h="44200" id="3" name="V05_Post_Utilization" w="32500" x="500" y="9300" />
+        <zone h="44200" id="4" name="V06_Energy_Histogram" w="32500" x="33750" y="9300" />
+        <zone h="44200" id="5" name="V07_Station_BoxPlot" w="32500" x="67000" y="9300" />
+        <zone h="44500" id="6" name="V09_Weather_Demand" w="32500" x="500" y="54500" />
+        <zone h="44500" id="7" name="V10_Termination_Faults" w="32500" x="33750" y="54500" />
+        <zone h="44500" id="8" name="V11_User_Frequency" w="32500" x="67000" y="54500" />
       </zones>
       <simple-id uuid="{14C41BB7-ADA7-6344-0DB2-7FEF0A753A05}" />
     </dashboard>
@@ -3360,19 +3441,58 @@
       <layout-options>
         <title>
           <formatted-text>
-            <run bold="true" fontalignment="1" fontsize="15">PySpark MLlib Regression Benchmark, Predictor Drivers &amp; Residual Diagnostics (V08, V12–V15)</run>
+            <run bold="true" fontalignment="1" fontsize="14">PySpark MLlib Regression Benchmark, Predictor Drivers &amp; Residual Diagnostics (V08, V12–V15)</run>
           </formatted-text>
         </title>
       </layout-options>
       <style />
       <size maxheight="900" maxwidth="1440" minheight="900" minwidth="1440" sizing-mode="fixed" />
       <zones>
-        <zone h="6000" id="2" type-v2="title" w="99000" x="500" y="800" />
-        <zone h="45500" id="3" name="V12_Model_Comparison" w="49000" x="500" y="7800" />
-        <zone h="45500" id="4" name="V13_Feature_Importance" w="49000" x="50500" y="7800" />
-        <zone h="45000" id="5" name="V08_Duration_vs_Power" w="32500" x="500" y="54200" />
-        <zone h="45000" id="6" name="V14_Actual_vs_Predicted" w="32500" x="33750" y="54200" />
-        <zone h="45000" id="7" name="V15_Station_Residuals" w="32500" x="67000" y="54200" />
+        <zone h="4400" id="2" type-v2="title" w="99000" x="500" y="500" />
+        <zone h="3400" id="90" type-v2="dashboard-object" w="32600" x="500" y="5200">
+          <button action="tabdoc:goto-sheet window-id=&quot;{DD0A1A8E-A35B-C6F3-2F85-C52ABF52FCE8}&quot;" button-type="text">
+            <button-visual-state>
+              <caption>1. Executive Overview (V01-V04, V12, V14)</caption>
+              <tooltip-text>Open 1. Executive Overview (V01-V04, V12, V14)</tooltip-text>
+              <button-caption-font-style fontcolor="#0f172a" fontname="Tableau Semibold" fontsize="10" />
+              <format attr="background-color" value="#e2e8f0" />
+              <format attr="border-style" value="solid" />
+              <format attr="border-width" value="1" />
+              <format attr="border-color" value="#cbd5e1" />
+            </button-visual-state>
+          </button>
+        </zone>
+        <zone h="3400" id="91" type-v2="dashboard-object" w="32600" x="33700" y="5200">
+          <button action="tabdoc:goto-sheet window-id=&quot;{B3285B72-42C0-6665-73C4-BD413A8D79DD}&quot;" button-type="text">
+            <button-visual-state>
+              <caption>2. Operations, Weather &amp; Faults (V05-V11)</caption>
+              <tooltip-text>Open 2. Operations, Weather &amp; Faults (V05-V11)</tooltip-text>
+              <button-caption-font-style fontcolor="#0f172a" fontname="Tableau Semibold" fontsize="10" />
+              <format attr="background-color" value="#e2e8f0" />
+              <format attr="border-style" value="solid" />
+              <format attr="border-width" value="1" />
+              <format attr="border-color" value="#cbd5e1" />
+            </button-visual-state>
+          </button>
+        </zone>
+        <zone h="3400" id="92" type-v2="dashboard-object" w="32600" x="66900" y="5200">
+          <button action="tabdoc:goto-sheet window-id=&quot;{9E022456-DF69-9BB1-0292-B8EEC64A97A0}&quot;" button-type="text">
+            <button-visual-state>
+              <caption>3. ML Regression Diagnostics (V08, V12-V15)</caption>
+              <tooltip-text>Open 3. ML Regression Diagnostics (V08, V12-V15)</tooltip-text>
+              <button-caption-font-style fontcolor="#ffffff" fontname="Tableau Semibold" fontsize="10" />
+              <format attr="background-color" value="#1e3a8a" />
+              <format attr="border-style" value="solid" />
+              <format attr="border-width" value="1" />
+              <format attr="border-color" value="#1e3a8a" />
+            </button-visual-state>
+          </button>
+        </zone>
+        <zone h="44200" id="3" name="V12_Model_Comparison" w="49000" x="500" y="9300" />
+        <zone h="44200" id="4" name="V13_Feature_Importance" w="49000" x="50500" y="9300" />
+        <zone h="44500" id="5" name="V08_Duration_vs_Power" w="32500" x="500" y="54500" />
+        <zone h="44500" id="6" name="V14_Actual_vs_Predicted" w="32500" x="33750" y="54500" />
+        <zone h="44500" id="7" name="V15_Station_Residuals" w="32500" x="67000" y="54500" />
       </zones>
       <simple-id uuid="{3293535E-8B62-6EFB-A131-E14BF63A41DE}" />
     </dashboard>
