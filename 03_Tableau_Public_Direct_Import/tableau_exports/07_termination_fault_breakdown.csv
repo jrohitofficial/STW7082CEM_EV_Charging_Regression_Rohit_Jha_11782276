@@ -9,8 +9,8 @@ Government Agency,2021,19162,10656,7441,1008,6,27,24,1065
 Shopping Mall,2019,6,2,2,2,0,0,0,2
 Financial Industrial Park,2021,6898,3390,2766,547,0,27,168,742
 Industrial Park,2020,5662,3530,1838,178,18,22,76,294
-Expressway Service District A,2020,3379,1343,1401,610,0,25,0,635
 Expressway Service District A,2021,7849,3772,3263,769,0,29,16,814
+Expressway Service District A,2020,3379,1343,1401,610,0,25,0,635
 Expressway Service District B,2021,6899,3482,2915,453,0,42,7,502
 Wholesale Market,2020,12126,4248,5050,2368,0,281,179,2828
 Tourist Attraction,2021,13114,5449,5430,1540,2,652,41,2235
@@ -21,14 +21,14 @@ Expressway Service District C,2021,27111,12915,10454,3672,0,48,22,3742
 Technology Park,2020,16396,8567,5973,1108,0,69,679,1856
 Shopping Mall,2020,20690,10143,8492,1094,5,48,908,2055
 Industrial Park,2021,11386,7953,3266,117,10,18,22,167
-Park B,2021,28516,17344,10101,928,2,47,94,1071
 Bus Station,2021,34307,21121,12388,600,6,59,133,798
+Park B,2021,28516,17344,10101,928,2,47,94,1071
 Wholesale Market,2021,15487,6566,5316,3023,0,211,371,3605
 Park A,2020,12749,4539,6112,1645,5,13,435,2098
 Expressway Service District B,2020,3124,1300,1485,314,0,15,10,339
 Bus Station,2019,4,2,0,2,0,0,0,2
 Expressway Service District B,2019,1,0,1,0,0,0,0,0
-Government Agency,2019,1,1,0,0,0,0,0,0
-Park B,2019,2,2,0,0,0,0,0,0
 Expressway Service District A,2019,1,0,0,1,0,0,0,1
+Park B,2019,2,2,0,0,0,0,0,0
 Expressway Service District C,2019,2,1,1,0,0,0,0,0
+Government Agency,2019,1,1,0,0,0,0,0,0

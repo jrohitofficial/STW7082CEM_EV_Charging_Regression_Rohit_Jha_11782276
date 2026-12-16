@@ -1,14 +1,14 @@
 Location_Information,test_sessions,station_rmse,station_mae,actual_avg_kwh,pred_avg_kwh
-Bus Station,10815,6.604,4.675,20.59,20.63
-Park B,10712,6.546,4.619,21.99,21.76
-Shopping Mall,9280,6.459,4.523,18.39,18.45
-Expressway Service District C,8207,5.519,3.633,15.3,15.34
-Government Agency,6698,6.908,4.886,22.91,22.89
-Technology Park,5597,5.968,4.167,19.85,19.88
-Wholesale Market,5460,6.301,4.231,16.6,16.49
-Park A,5104,5.916,3.816,12.67,12.93
-Tourist Attraction,4020,6.478,4.23,17.74,17.5
-Financial Industrial Park,3524,6.363,4.419,20.24,20.21
-Industrial Park,3391,6.248,4.234,18.35,18.53
-Expressway Service District A,2210,4.875,3.066,15.92,15.55
-Expressway Service District B,2002,5.202,3.338,16.69,16.49
+Bus Station,10815,6.593,4.67,20.59,20.63
+Park B,10712,6.539,4.615,21.99,21.77
+Shopping Mall,9280,6.447,4.516,18.39,18.45
+Expressway Service District C,8207,5.519,3.632,15.3,15.34
+Government Agency,6698,6.916,4.891,22.91,22.9
+Technology Park,5597,5.958,4.162,19.85,19.89
+Wholesale Market,5460,6.294,4.223,16.6,16.49
+Park A,5104,5.914,3.812,12.67,12.94
+Tourist Attraction,4020,6.48,4.228,17.74,17.5
+Financial Industrial Park,3524,6.352,4.415,20.24,20.22
+Industrial Park,3391,6.24,4.233,18.35,18.53
+Expressway Service District A,2210,4.868,3.061,15.92,15.58
+Expressway Service District B,2002,5.206,3.336,16.69,16.49

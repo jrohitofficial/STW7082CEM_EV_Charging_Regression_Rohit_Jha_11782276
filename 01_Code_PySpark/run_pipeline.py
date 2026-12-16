@@ -72,21 +72,36 @@ from pyspark.sql import SparkSession
 from pyspark.sql import functions as F
 from pyspark.sql.types import DoubleType, IntegerType
 
-# Supports both local multi-core ("local[*]") and Spark Standalone multi-worker ("spark://localhost:7077")
+# Supports both Spark Standalone multi-worker ("spark://localhost:7077") and local multi-core ("local[*]")
 SPARK_MASTER = os.environ.get("SPARK_MASTER", "local[*]")
+os.environ.setdefault("SPARK_SCALA_VERSION", "2.12")
+if "PYSPARK_PYTHON" not in os.environ:
+    os.environ["PYSPARK_PYTHON"] = sys.executable
 
-spark = (
+builder = (
     SparkSession.builder
     .appName("STW7082CEM_EV_Charging_Regression_Rohit_Jha_11782276")
     .master(SPARK_MASTER)
-    .config("spark.driver.memory", "3g")
+    .config("spark.driver.memory", "2g")
     .config("spark.sql.shuffle.partitions", "16")
     .config("spark.sql.adaptive.enabled", "true")
     .config("spark.serializer", "org.apache.spark.serializer.KryoSerializer")
     .config("spark.hadoop.dfs.replication", "2")
     .config("spark.ui.enabled", "true")
-    .getOrCreate()
 )
+if SPARK_MASTER.startswith("spark://"):
+    builder = (
+        builder
+        .config("spark.driver.host", "localhost")
+        .config("spark.driver.extraJavaOptions", "-Djava.net.preferIPv4Stack=true")
+        .config("spark.executor.extraJavaOptions", "-Djava.net.preferIPv4Stack=true")
+        .config("spark.executor.cores", "4")
+        .config("spark.executor.memory", "1536m")
+        .config("spark.cores.max", "8")
+        .config("spark.executorEnv.SPARK_SCALA_VERSION", "2.12")
+        .config("spark.executorEnv.PYSPARK_PYTHON", sys.executable)
+    )
+spark = builder.getOrCreate()
 spark.sparkContext.setLogLevel("WARN")
 
 print(f"Spark Version       : {spark.version}")
@@ -740,6 +755,7 @@ user_freq = (
     clean_df.groupBy("User_ID")
     .agg(
         F.count("*").alias("user_sessions"),
+        F.sum("Transaction_Power_kWh").alias("user_kwh"),
         F.avg("Transaction_Power_kWh").alias("user_avg_kwh"),
     )
     .withColumn(
@@ -753,6 +769,7 @@ user_freq = (
     .agg(
         F.count("*").alias("users"),
         F.sum("user_sessions").alias("total_sessions"),
+        F.round(F.sum("user_kwh"), 2).alias("total_kwh"),
         F.round(F.avg("user_avg_kwh"), 2).alias("avg_kwh_per_session"),
     )
 )
@@ -785,7 +802,7 @@ audit_payload = {
     "top_features": fi_rows,
     "total_mwh": round(clean_df.agg(F.sum("Transaction_Power_kWh")).collect()[0][0] / 1000.0, 2),
     "mean_kwh": round(clean_df.agg(F.avg("Transaction_Power_kWh")).collect()[0][0], 2),
-    "median_kwh": round(clean_df.approxQuantile("Transaction_Power_kWh", [0.5], 0.001)[0], 2),
+    "median_kwh": round(float(clean_df.approxQuantile("Transaction_Power_kWh", [0.5], 1e-5)[0]), 2),
     "max_kwh": round(clean_df.agg(F.max("Transaction_Power_kWh")).collect()[0][0], 2),
     "unique_stations": clean_df.select("Location_Information").distinct().count(),
     "unique_districts": clean_df.select("District_Name").distinct().count(),

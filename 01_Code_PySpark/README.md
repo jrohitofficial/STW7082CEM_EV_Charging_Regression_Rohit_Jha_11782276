@@ -20,7 +20,8 @@
    # Multi-core localhost execution (default)
    .\.venv\Scripts\python.exe run_pipeline.py
 
-   # Optional Spark Standalone cluster mode
+   # Optional 2-Worker Spark Standalone cluster mode
+   $env:SPARK_SCALA_VERSION = "2.12"
    $env:SPARK_MASTER = "spark://localhost:7077"
    .\.venv\Scripts\python.exe run_pipeline.py
    ```
